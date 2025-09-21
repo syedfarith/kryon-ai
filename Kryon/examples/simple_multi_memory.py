@@ -13,7 +13,7 @@ from Kryon.Database import LocalMemory
 def quick_start_example():
     """Quick start with local memory only."""
     # Create LLM
-    api_key = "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"  # Replace with your API key
+    api_key = ""  # Replace with your API key
     llm = GroqLLM(api_key=api_key, model="openai/gpt-oss-120b")
     
     # Simple local memory configuration
@@ -32,7 +32,7 @@ def quick_start_example():
 
 def advanced_config_example():
     """Advanced configuration with multiple backends."""
-    api_key = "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"  # Replace with your API key
+    api_key = ""  # Replace with your API key
     llm = GroqLLM(api_key=api_key, model="openai/gpt-oss-120b")
     
     # Configure multiple memory backends

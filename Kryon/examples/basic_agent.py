@@ -12,7 +12,7 @@ from Kryon.core.predefined_tools import explain, llm_summarize
 def main():
     """Simple agent example without memory backends."""
     # Replace with your actual API key
-    API_KEY = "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"
+    API_KEY = ""
     
     # Create LLM
     llm = GroqLLM(api_key=API_KEY, model="openai/gpt-oss-120b")
