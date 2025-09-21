@@ -1,0 +1,19 @@
+# Optional dependencies for Kryon Agent multi-backend memory system
+
+# MongoDB support
+pymongo>=4.0.0
+
+# Vector database support  
+chromadb>=0.4.0
+pinecone-client>=2.2.0
+
+# OpenAI embeddings (for vector memory)
+openai>=1.0.0
+
+# Additional vector database options
+# qdrant-client>=1.0.0  # For Qdrant support
+# weaviate-client>=3.0.0  # For Weaviate support
+
+# Production deployment
+# redis>=4.0.0  # For Redis memory backend (future)
+# elasticsearch>=8.0.0  # For Elasticsearch memory backend (future)
